@@ -778,7 +778,7 @@ main > .section:last-child { padding-bottom: 120px; }
 /* One bold line, like a second headline, in the hero navy */
 .about-page__lead {
   margin: 0 0 28px;
-  font-size: 32px;
+  font-size: var(--h2-size);
   font-weight: var(--weight-medium);
   line-height: 1.25 !important;
   color: var(--color-accent-strong);
@@ -817,7 +817,6 @@ main > .section:last-child { padding-bottom: 120px; }
   .about-page__text p { margin-bottom: 20px; }
   .about-page__text .button { margin-top: 4px; }
   .about-page__hello { font-size: 16px; }
-  .about-page__lead { font-size: 24px; }
 }
 
 /* About page: Beyond the screen — a short line, then three photos */
@@ -911,7 +910,7 @@ main > .section:last-child { padding-bottom: 120px; }
 /* Same style as the About page's opening line */
 .resume-head__name {
   margin: 0 0 4px;
-  font-size: 32px;
+  font-size: var(--h2-size);
   font-weight: var(--weight-medium);
   line-height: 1.25;
   color: var(--color-accent-strong);
@@ -1025,7 +1024,7 @@ main > .section:last-child { padding-bottom: 120px; }
 main > .resume-section:last-child { padding-bottom: 120px; }
 
 @media (max-width: 767px) {
-  .resume-head__name { font-size: 24px; }
+
   .resume-head__eyebrow { font-size: 16px; }
   .resume-row,
   .resume-skills { grid-template-columns: 1fr; gap: 8px; }

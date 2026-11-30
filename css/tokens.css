@@ -38,7 +38,7 @@
 @media (min-width: 768px) {
   :root {
     --h1-size: 64px;
-    --h2-size: 54px;
+    --h2-size: 44px; /* every heading except the homepage hero */
     --h3-size: 36px;
     --text-primary-size: 18px;
     --text-secondary-size: 16px;
