@@ -1311,6 +1311,9 @@ main > .resume-section:last-child { padding-bottom: 120px; }
 .button:active .button__dot,
 .button.is-tapped .button__dot,
 .button:focus-visible .button__dot { transform: scale(1); }
+.button:active .button__dot--star,
+.button.is-tapped .button__dot--star,
+.button:focus-visible .button__dot--star { transform: scale(1) rotate(90deg); }
 
 /* Touch screens: a tap plays a quicker version of the hover, and
    js/buttons.js opens the link once it has finished (~0.3s) */
@@ -1323,6 +1326,7 @@ main > .resume-section:last-child { padding-bottom: 120px; }
 @media (hover: hover) {
   .button:hover { color: var(--color-accent-strong); }
   .button:hover .button__dot { transform: scale(1); }
+  .button:hover .button__dot--star { transform: scale(1) rotate(90deg); }
 }
 
 .button:focus-visible {
