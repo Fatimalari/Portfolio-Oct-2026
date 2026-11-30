@@ -55,8 +55,7 @@
 
 /* The flower from the hero sticker, drawn with a mask so it takes the navy */
 .site-header__loc::before,
-.hero__loc::before,
-.resume-head__eyebrow::before {
+.hero__loc::before {
   content: "";
   flex: none;
   width: 14px;
@@ -898,9 +897,6 @@ main > .section:last-child { padding-bottom: 120px; }
 
 /* Small grey label above the name, like the greetings on the other pages */
 .resume-head__eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 8px;
   margin: 0 0 12px;
   font-size: 20px;
   font-weight: var(--weight-medium);
