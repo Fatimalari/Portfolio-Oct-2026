@@ -971,7 +971,6 @@ main > .section:last-child { padding-bottom: 120px; }
 .resume-row__points li::marker { color: var(--color-accent); }
 
 .resume-summary {
-  max-width: 44em; /* same measure as the experience bullets */
   margin: 48px 0 0;
   line-height: 1.6;
 }
