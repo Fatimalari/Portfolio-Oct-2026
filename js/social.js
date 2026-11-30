@@ -40,3 +40,39 @@
     });
   });
 })();
+
+/* "Say hi" footer: on desktop, clicking the email copies it and the hint
+   next to it says "Copied!" for a moment. On touch screens, or if copying
+   isn't possible, the mailto: link opens the mail app as usual. */
+(function () {
+  var link = document.querySelector(".sayhi__mail[data-email]");
+  if (!link) return;
+
+  var hint = link.parentNode.querySelector(".sayhi__hint");
+  var hintText = hint ? hint.textContent : "";
+  var desktop = window.matchMedia("(hover: hover) and (min-width: 768px)");
+  var timer;
+
+  var status = document.createElement("span");
+  status.className = "visually-hidden";
+  status.setAttribute("role", "status");
+  link.parentNode.appendChild(status);
+
+  link.addEventListener("click", function (event) {
+    var email = link.getAttribute("data-email");
+    if (!email || !desktop.matches || !navigator.clipboard) return;
+
+    event.preventDefault();
+    navigator.clipboard.writeText(email).then(function () {
+      if (hint) hint.textContent = "Copied!";
+      status.textContent = "Email address copied";
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        if (hint) hint.textContent = hintText;
+        status.textContent = "";
+      }, 1600);
+    }, function () {
+      window.location.href = link.href;
+    });
+  });
+})();

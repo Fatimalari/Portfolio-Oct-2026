@@ -224,10 +224,7 @@ html.menu-open { overflow: hidden; } /* no page scrolling behind the drawer */
 /* Hero */
 .hero {
   position: relative;
-  min-height: 80vh;
-  min-height: 80svh;
   display: flex;
-  align-items: flex-end;
   padding: 160px var(--gutter) 62px;
 }
 
@@ -242,10 +239,80 @@ html.menu-open { overflow: hidden; } /* no page scrolling behind the drawer */
   gap: 32px;
 }
 
-/* Small greeting above the display title */
+/* Text on the left, the photo with its sticker on the right */
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 56px;
+  align-items: center;
+}
+
+.hero__intro {
+  max-width: 30em;
+  margin: 40px 0 0;
+  font-size: 22px;
+  line-height: 1.6;
+  color: var(--color-accent-strong);
+}
+
+.hero__photo { position: relative; }
+
+.hero__photo picture {
+  display: block;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--color-secondary);
+}
+
+.hero__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+
+.hero__badge {
+  position: absolute;
+  right: -28px;
+  bottom: -36px;
+  display: grid;
+  place-items: center;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #dfe5ff;
+  color: var(--color-accent-strong);
+}
+
+.hero__badge-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation: badge-spin 18s linear infinite;
+}
+
+.hero__badge-ring text {
+  font-size: 10px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: currentColor;
+}
+
+.hero__badge-star { width: 30px; height: 30px; }
+
+@keyframes badge-spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__badge-ring { animation: none; }
+}
+
+/* Small greeting above the headline */
 .hero__hello {
-  flex: 0 0 100%;
-  margin: 0 0 -8px;
+  margin: 0 0 20px;
   font-size: 20px;
   font-weight: var(--weight-medium);
   line-height: 1.4;
@@ -264,11 +331,12 @@ html.menu-open { overflow: hidden; } /* no page scrolling behind the drawer */
 }
 
 .hero__subtitle {
-  max-width: 22em;
   margin: 0;
-  font-size: var(--h2-size);
+  font-size: min(64px, 4.6vw);
   font-weight: var(--weight-medium);
-  line-height: 1.15;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--color-accent-strong);
 }
 
 .hero__line { display: block; }
@@ -480,9 +548,13 @@ html.menu-open { overflow: hidden; } /* no page scrolling behind the drawer */
     padding: 140px var(--gutter) 40px;
   }
   .hero__content { flex: none; }
-  .hero__head { gap: 24px; }
-  .hero__hello { font-size: 16px; margin-bottom: -8px; }
-  .hero__title { --title-clear: 0px; } /* icons sit above the title here */
+  .hero__grid { grid-template-columns: 1fr; gap: 40px; }
+  .hero__photo { order: -1; width: 70%; }
+  .hero__badge { width: 96px; height: 96px; right: -36px; bottom: -24px; }
+  .hero__loc { margin-bottom: 16px; }
+  .hero__hello { font-size: 16px; margin-bottom: 12px; }
+  .hero__subtitle { font-size: 40px; }
+  .hero__intro { margin-top: 24px; font-size: 18px; }
 
   /* Mobile: 24px logos in 44px circles, in a row above the headline */
   .social {
@@ -1368,10 +1440,97 @@ main > .resume-section:last-child { padding-bottom: 120px; }
 /* Hero headline: hidden until motion.js fades it in (with a CSS fallback
    so it can never stay hidden if the script doesn't run) */
 .motion:not(.hero-ready) .hero__hello,
-.motion:not(.hero-ready) .hero__title,
-.motion:not(.hero-ready) .hero__subtitle {
+.motion:not(.hero-ready) .hero__subtitle,
+.motion:not(.hero-ready) .hero__intro,
+.motion:not(.hero-ready) .hero__photo {
   opacity: 0;
   animation: hero-fallback 0s 6s forwards;
 }
 
 @keyframes hero-fallback { to { opacity: 1; } }
+
+/* Footer: one "Say hi" row with the email (click copies it on desktop)
+   and round links to LinkedIn, Instagram and the resume */
+.sayhi__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin: 0 var(--gutter);
+  padding: 120px 0 80px;
+}
+
+.sayhi__left {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px 28px;
+}
+
+.sayhi__label {
+  margin: 0;
+  font-size: 34px;
+  font-weight: var(--weight-medium);
+  color: var(--color-text-muted);
+}
+
+.sayhi__mail {
+  position: relative;
+  font-size: 34px;
+  font-weight: var(--weight-medium);
+  color: var(--color-accent-strong);
+  text-decoration: none;
+}
+
+.sayhi__mail::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: currentColor;
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.sayhi__hint {
+  align-self: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--color-secondary);
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+}
+
+.sayhi__icons {
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sayhi__icons a {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+  color: var(--color-text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.sayhi__icons a:hover,
+.sayhi__icons a:focus-visible { background: var(--color-accent-strong); color: #fff; }
+
+.sayhi__icons svg { width: 22px; height: 22px; }
+
+@media (max-width: 767px) {
+  .sayhi__row { flex-direction: column; align-items: flex-start; padding: 72px 0 56px; }
+  .sayhi__left { flex-direction: column; gap: 8px; }
+  .sayhi__label, .sayhi__mail { font-size: 22px; }
+  .sayhi__hint { display: none; }
+}

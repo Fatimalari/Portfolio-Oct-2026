@@ -18,7 +18,7 @@
     ".experience-row",
     ".marquee",
     ".contact__title", ".contact .button",
-    ".site-footer__bar",
+    ".site-footer__bar", ".sayhi__row",
     ".about-page__title", ".about-page__text", ".about-page__media",
     ".approach__item", ".insights__intro",
     ".beyond__text", ".beyond__photo",
@@ -56,7 +56,7 @@
   }
 
   function fadeHero() {
-    var hero = gsap.utils.toArray(".hero__hello, .hero__title, .hero__subtitle");
+    var hero = gsap.utils.toArray(".hero__hello, .hero__subtitle, .hero__intro, .hero__photo");
     if (!hero.length) return function () {};
     gsap.set(hero, { opacity: 0, y: FADE.y });
     root.classList.add("hero-ready"); // hand visibility over from the CSS guard to GSAP
