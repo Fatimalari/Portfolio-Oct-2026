@@ -242,7 +242,7 @@ html.menu-open { overflow: hidden; } /* no page scrolling behind the drawer */
 /* Text on the left, the photo with its sticker on the right */
 .hero__grid {
   display: grid;
-  grid-template-columns: 1fr 300px;
+  grid-template-columns: 1fr 380px;
   gap: 56px;
   align-items: center;
 }
@@ -549,7 +549,7 @@ html.menu-open { overflow: hidden; } /* no page scrolling behind the drawer */
   }
   .hero__content { flex: none; }
   .hero__grid { grid-template-columns: 1fr; gap: 40px; }
-  .hero__photo { order: -1; width: 70%; }
+  .hero__photo { order: -1; width: 82%; }
   .hero__badge { width: 96px; height: 96px; right: -36px; bottom: -24px; }
   .hero__loc { margin-bottom: 16px; }
   .hero__hello { font-size: 16px; margin-bottom: 12px; }
