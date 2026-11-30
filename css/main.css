@@ -766,6 +766,22 @@ main > .section:last-child { padding-bottom: 120px; }
   line-height: 1.6;
 }
 
+.about-page__hello {
+  margin-bottom: 12px !important;
+  font-size: 20px;
+  font-weight: var(--weight-medium);
+  color: var(--color-text-muted);
+}
+
+/* One bold line, like a second headline, in the hero navy */
+.about-page__lead {
+  margin: 0 0 28px;
+  font-size: 32px;
+  font-weight: var(--weight-medium);
+  line-height: 1.25 !important;
+  color: var(--color-accent-strong);
+}
+
 .about-page__text .button { margin-top: 16px; }
 
 .about-page__media picture {
@@ -798,6 +814,8 @@ main > .section:last-child { padding-bottom: 120px; }
   .about-page__grid { grid-template-columns: 1fr; gap: 40px; }
   .about-page__text p { margin-bottom: 20px; }
   .about-page__text .button { margin-top: 4px; }
+  .about-page__hello { font-size: 16px; }
+  .about-page__lead { font-size: 24px; }
 }
 
 /* About page: Beyond the screen — a short line, then three photos */
