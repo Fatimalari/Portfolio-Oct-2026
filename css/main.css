@@ -1495,15 +1495,6 @@ main > .resume-section:last-child { padding-bottom: 120px; }
   transition: transform 0.3s ease;
 }
 
-.sayhi__hint {
-  align-self: center;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: var(--color-secondary);
-  font-size: var(--label-size);
-  font-weight: var(--weight-semibold);
-}
-
 .sayhi__icons {
   display: flex;
   gap: 12px;
@@ -1532,5 +1523,4 @@ main > .resume-section:last-child { padding-bottom: 120px; }
   .sayhi__row { flex-direction: column; align-items: flex-start; padding: 72px 0 56px; }
   .sayhi__left { flex-direction: column; gap: 8px; }
   .sayhi__label, .sayhi__mail { font-size: 22px; }
-  .sayhi__hint { display: none; }
 }

@@ -41,15 +41,14 @@
   });
 })();
 
-/* "Say hi" footer: on desktop, clicking the email copies it and the hint
-   next to it says "Copied!" for a moment. On touch screens, or if copying
-   isn't possible, the mailto: link opens the mail app as usual. */
+/* "Say hi" footer: on desktop, clicking the email copies it and the link
+   reads "Copied!" for a moment. On touch screens, or if copying isn't
+   possible, the mailto: link opens the mail app as usual. */
 (function () {
   var link = document.querySelector(".sayhi__mail[data-email]");
   if (!link) return;
 
-  var hint = link.parentNode.querySelector(".sayhi__hint");
-  var hintText = hint ? hint.textContent : "";
+  var linkText = link.textContent;
   var desktop = window.matchMedia("(hover: hover) and (min-width: 768px)");
   var timer;
 
@@ -64,11 +63,11 @@
 
     event.preventDefault();
     navigator.clipboard.writeText(email).then(function () {
-      if (hint) hint.textContent = "Copied!";
+      link.textContent = "Copied!";
       status.textContent = "Email address copied";
       clearTimeout(timer);
       timer = setTimeout(function () {
-        if (hint) hint.textContent = hintText;
+        link.textContent = linkText;
         status.textContent = "";
       }, 1600);
     }, function () {
