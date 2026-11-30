@@ -741,11 +741,12 @@ main > .section:last-child { padding-bottom: 120px; }
   padding: 200px var(--gutter) 0; /* top clears the header */
 }
 
+/* Same size and weight as the homepage hero headline */
 .about-page__title,
 .resume-page__title {
-  margin: 0 0 64px;
-  font-size: min(128px, calc((100vw - 2 * var(--gutter)) / 7.4));
-  font-weight: var(--weight-semibold);
+  margin: 0 0 56px;
+  font-size: min(64px, 4.6vw);
+  font-weight: var(--weight-medium);
   line-height: 1.1;
   letter-spacing: -0.02em;
 }
@@ -791,7 +792,7 @@ main > .section:last-child { padding-bottom: 120px; }
   .about-page,
   .resume-page { padding: 120px var(--gutter) 0; }
   .about-page__title,
-  .resume-page__title { margin-bottom: 32px; }
+  .resume-page__title { margin-bottom: 32px; font-size: 40px; }
   .about-page__grid { grid-template-columns: 1fr; gap: 40px; }
   .about-page__text p { margin-bottom: 20px; }
   .about-page__text .button { margin-top: 4px; }
