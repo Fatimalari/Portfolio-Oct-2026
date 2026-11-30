@@ -1238,6 +1238,19 @@ main > .resume-section:last-child { padding-bottom: 120px; }
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease;
 }
 
+/* Star variant (Selected work), the same flower as the hero sticker:
+   it turns a quarter as it grows */
+.button__dot--star {
+  border-radius: 0;
+  background: none;
+  color: var(--color-accent-strong);
+  transform: scale(0.8);
+}
+
+.work-card:hover .work-card__cta .button__dot--star,
+.work-card.is-tapped .work-card__cta .button__dot--star,
+.work-card:focus-visible .work-card__cta .button__dot--star { transform: scale(1) rotate(90deg); }
+
 .button__label { position: relative; display: block; }
 
 /* On top of the dot and colour, a navy line slides in under the text
