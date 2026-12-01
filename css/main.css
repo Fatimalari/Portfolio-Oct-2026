@@ -1824,9 +1824,34 @@ main > .resume-section:last-child { padding-bottom: 120px; }
 /* one column inside: heading above its text */
 .case-section { grid-template-columns: minmax(0, 1fr); }
 .case-section__head { margin-bottom: 24px; }
-.case-design__text { max-width: 40em; }
+.case-design__text { max-width: none; } /* full width, like the other sections */
 
 @media (max-width: 1023px) {
   .case { display: block; }
   .case-nav { display: none; }
+}
+
+/* Screen recordings in Key designs loop quietly, like animated screenshots */
+.case-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--color-secondary);
+}
+
+/* Summary: Problem, What I did and Outcome stacked in one column, each
+   label beside its text, lined up with the rest of the page */
+.case-summary { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 8px 40px; }
+.case-summary__item {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 24px;
+  padding: 24px 0;
+}
+.case-summary__item + .case-summary__item { border-top: 1px solid var(--color-border); }
+.case-summary .case-summary__label { margin: 0; padding-top: 3px; }
+
+@media (max-width: 767px) {
+  .case-summary { padding: 4px 20px; }
+  .case-summary__item { grid-template-columns: 1fr; gap: 6px; padding: 20px 0; }
 }
