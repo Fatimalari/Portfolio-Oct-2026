@@ -1855,3 +1855,11 @@ main > .resume-section:last-child { padding-bottom: 120px; }
   .case-summary { padding: 4px 20px; }
   .case-summary__item { grid-template-columns: 1fr; gap: 6px; padding: 20px 0; }
 }
+
+/* An image inside a section's text (e.g. the original design), with a caption */
+.case-media--inline { margin: 0 0 40px; }
+.case-media figcaption {
+  margin-top: 12px;
+  font-size: var(--text-secondary-size);
+  color: var(--color-text-muted);
+}

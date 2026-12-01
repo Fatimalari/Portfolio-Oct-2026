@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DHL Hungary case study — Fatima Lari, UX/UI Designer</title>
+  <meta name="description" content="How Fatima Lari redesigned DHL Hungary’s homepage around tracking, clear paths for private and business senders, and trust.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DHL Hungary case study — Fatima Lari, UX/UI Designer">
+  <meta property="og:description" content="How Fatima Lari redesigned DHL Hungary’s homepage around tracking, clear paths for private and business senders, and trust.">
+  <meta property="og:url" content="https://fatimalari.github.io/Portfolio-Oct-2026/dhl-hungary.html">
+  <meta property="og:image" content="https://fatimalari.github.io/Portfolio-Oct-2026/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/poppins-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css?v=120">
+  <link rel="stylesheet" href="css/main.css?v=120">
+  <script>
+    /* Lets iOS Safari show :active (tap) states */
+    document.addEventListener("touchstart", function () {}, { passive: true });
+  </script>
+  <script src="js/vendor/gsap.min.js?v=120" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js?v=120" defer></script>
+  <script src="js/motion.js?v=120" defer></script>
+  <script src="js/social.js?v=120" defer></script>
+  <script src="js/buttons.js?v=120" defer></script>
+  <script src="js/clock.js?v=120" defer></script>
+  <script src="js/menu.js?v=120" defer></script>
+  <script src="js/case-nav.js?v=120" defer></script>
+  <script src="js/header.js?v=120" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-header__logo" href="./">Fatima Lari</a>
+    <p class="site-header__loc"><span>Debrecen, Hungary<span class="js-local-time"></span></span></p>
+    <nav class="site-header__nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-drawer" aria-label="Open menu">
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+    </button>
+  </header>
+
+  <!-- Phone menu: a drawer that slides in from the right (js/menu.js) -->
+  <div class="drawer" id="menu-drawer" hidden>
+    <div class="drawer__backdrop" data-close-menu></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <button class="drawer__close" type="button" aria-label="Close menu" data-close-menu>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav aria-label="Mobile">
+        <ul class="drawer__links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <article class="case">
+      <!-- Contents: stays in view on desktop and marks the section being read (js/case-nav.js) -->
+      <nav class="case-nav" aria-label="On this page">
+        <p class="case-nav__label">On this page</p>
+        <ol class="case-nav__list">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#problem">The problem</a></li>
+          <li><a href="#goals">Redesign goals</a></li>
+          <li><a href="#designs">Key designs</a></li>
+          <li><a href="#outcome">Outcome</a></li>
+          <li><a href="#next">What I’d test next</a></li>
+        </ol>
+      </nav>
+
+      <header class="case-hero" id="overview">
+        <p class="case-hero__eyebrow">Case study · Homepage redesign</p>
+        <h1 class="case-hero__title">DHL Hungary</h1>
+        <p class="case-hero__intro">A concept redesign of DHL Hungary’s homepage. The original tried to serve private senders and businesses from one page, so navigation felt unclear, key tasks were buried, and first-time visitors struggled to see what DHL offers and why they should trust it.</p>
+
+        <dl class="case-facts">
+          <div><dt>Timeline</dt><dd>2 weeks</dd></div>
+          <div><dt>Platform</dt><dd>Website</dd></div>
+          <div><dt>Role</dt><dd>UX/UI Designer</dd></div>
+          <div><dt>Work type</dt><dd>Concept</dd></div>
+        </dl>
+      </header>
+
+      <figure class="case-media case-media--cover">
+        <picture>
+            <source srcset="images/case/dhl/cover.webp" type="image/webp">
+            <img src="images/case/dhl/cover.jpg" width="1600" height="980" decoding="async" alt="Redesigned DHL Hungary homepage on a laptop: “Send it anywhere. Track it everywhere.” with a tracking field over a DHL van">
+          </picture>
+      </figure>
+
+      <section class="case-summary" aria-label="Summary">
+        <div class="case-summary__item">
+          <p class="case-summary__label">Problem</p>
+          <p>Tracking, the most common task, was competing with everything else, and private and business visitors were tangled into one confusing flow.</p>
+        </div>
+        <div class="case-summary__item">
+          <p class="case-summary__label">What I did</p>
+          <p>Reorganised the homepage around tracking, split the private and business paths, rewrote every label around outcomes and added a trust layer.</p>
+        </div>
+        <div class="case-summary__item">
+          <p class="case-summary__label">Outcome</p>
+          <p>A homepage built on prioritisation rather than decoration, where people can find and complete their most common tasks faster.</p>
+        </div>
+      </section>
+
+      <section class="case-section" id="problem" aria-labelledby="case-problem">
+        <div class="case-section__head">
+          <p class="case-section__num">01</p>
+          <h2 class="case-section__title" id="case-problem">The problem</h2>
+        </div>
+        <div class="case-section__body">
+          <p class="case-lead">Looking at the existing homepage, several issues worked against both the user experience and the page’s core jobs.</p>
+          <figure class="case-media case-media--inline">
+            <picture>
+            <source srcset="images/case/dhl/old-design.webp" type="image/webp">
+            <img src="images/case/dhl/old-design.jpg" width="1600" height="1083" loading="lazy" decoding="async" alt="The original DHL Hungary homepage: a tracking field over a courier photo, overlapping cards, yellow banners and long service sections for corporate customers">
+          </picture>
+            <figcaption>The original homepage</figcaption>
+          </figure>
+          <ul class="case-points">
+            <li><h3>The main task doesn’t win</h3><p>The tracking field sits in the hero, but a cluster of overlapping cards right beneath it competes for the same attention. The most common task doesn’t visually stand out.</p></li>
+            <li><h3>Copy describes features, not outcomes</h3><p>Labels like “Find the right service” and “Estimated cost for comparison purposes” don’t tell people what they get or how long it takes, which makes every click feel like a guess.</p></li>
+            <li><h3>Two audiences are tangled</h3><p>“For corporate customers only” appears again and again, which is jarring for someone who just wants to send one box. The page never cleanly separates private senders from businesses.</p></li>
+            <li><h3>No reason to trust</h3><p>No scale, no reliability signal, nothing beyond the logo. For a service whose whole value is “your parcel will arrive”, that’s a missed opportunity.</p></li>
+            <li><h3>Two stray banners</h3><p>The customs notice and the “DHL for your business” strip feel placed on the page rather than designed into it. They interrupt the flow and push the core services further down.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="case-section" id="goals" aria-labelledby="case-goals">
+        <div class="case-section__head">
+          <p class="case-section__num">02</p>
+          <h2 class="case-section__title" id="case-goals">Redesign goals</h2>
+        </div>
+        <div class="case-section__body">
+          <p class="case-lead">Fix the issues above, simplify the layout and make the page easier to use for everyone.</p>
+          <ol class="case-goals">
+            <li>Lead with the brand promise, while keeping tracking the most prominent thing in the hero.</li>
+            <li>Separate the private sender flow from the business flow, so each audience finds its path quickly.</li>
+            <li>Rewrite every label and call to action as a clear, outcome-led promise.</li>
+            <li>Turn the two stray banners into a clean top alert and a proper page section.</li>
+            <li>Add a trust layer that gives a cautious shipper a reason to believe.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="case-section case-section--designs" id="designs" aria-labelledby="case-designs">
+        <div class="case-section__head">
+          <p class="case-section__num">03</p>
+          <h2 class="case-section__title" id="case-designs">Key designs</h2>
+        </div>
+
+        <div class="case-design">
+          <div class="case-design__text">
+            <h3>A hero that states the promise</h3>
+            <p>The original labelled a function next to a low-energy photo of a courier among leaves. I led with the brand promise, “Send it anywhere. Track it everywhere.”, paired with a moving van to signal speed and reach. The tracking field stays the most prominent element, so the promise sets the tone but the task still wins the eye.</p>
+          </div>
+          <figure class="case-media">
+            <video src="images/case/dhl/hero.mp4" poster="images/case/dhl/hero-poster.jpg" width="1064" height="614" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: the redesigned hero with the brand promise and tracking field"></video>
+          </figure>
+        </div>
+
+
+        <div class="case-design">
+          <div class="case-design__text">
+            <h3>Rethinking the two stray banners</h3>
+            <p>I turned the customs notice into a slim alert bar at the top, so it’s visible without getting in the way, and rebuilt the business banner into a full-width section with one clear message and a single call to action.</p>
+          </div>
+          <figure class="case-media">
+            <video src="images/case/dhl/banners.mp4" poster="images/case/dhl/banners-poster.jpg" width="1062" height="614" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: the slim alert bar and the new full-width business section"></video>
+          </figure>
+        </div>
+
+
+        <div class="case-design">
+          <div class="case-design__text">
+            <h3>A trust layer</h3>
+            <p>I added a band of real scale numbers, so private and business visitors get a reason to believe. Concrete scale is exactly the proof a cautious shipper looks for, and it takes a second to read.</p>
+          </div>
+          <figure class="case-media">
+            <video src="images/case/dhl/trust.mp4" poster="images/case/dhl/trust-poster.jpg" width="962" height="598" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: the red “Numbers behind every parcel” band counting up"></video>
+          </figure>
+        </div>
+
+
+        <div class="case-design">
+          <div class="case-design__text">
+            <h3>Action cards rewritten around outcomes</h3>
+            <p>I rewrote each vague label as a concrete promise: a real starting price and next-day speed, a quote in under 60 seconds, and the actual benefits of the partner programme. People click when they can predict what happens next.</p>
+          </div>
+          <figure class="case-media">
+            <picture>
+            <source srcset="images/case/dhl/action-cards.webp" type="image/webp">
+            <img src="images/case/dhl/action-cards.jpg" width="1600" height="546" loading="lazy" decoding="async" alt="Three action cards: Parcel now (from €8.90, next-day), Request a quote (under 60 seconds) and Parcel partner (dedicated rates and API integrations)">
+          </picture>
+          </figure>
+        </div>
+
+      </section>
+
+      <section class="case-section" id="outcome" aria-labelledby="case-outcome">
+        <div class="case-section__head">
+          <p class="case-section__num">04</p>
+          <h2 class="case-section__title" id="case-outcome">Outcome</h2>
+        </div>
+        <div class="case-section__body">
+          <p class="case-lead">The redesign focused on prioritisation rather than decoration. Instead of showing everything at once, the homepage is organised so people can find and complete their most common tasks faster.</p>
+          <p>Secondary content is still there, just no longer competing for attention.</p>
+          <p>One decision worth highlighting: the full-width red stats band and the darker footer go slightly beyond DHL’s usual visual style. I chose them for a stronger hierarchy, more trust and a more distinctive footer, and since the red is part of DHL’s brand, it still feels consistent. On a real client project, this is a decision I’d review with brand stakeholders before finalising.</p>
+        </div>
+      </section>
+
+      <figure class="case-media case-media--wide">
+        <picture>
+            <source srcset="images/case/dhl/overview.webp" type="image/webp">
+            <img src="images/case/dhl/overview.jpg" width="1600" height="1194" loading="lazy" decoding="async" alt="Overview of the full redesigned DHL Hungary homepage, from the hero to the red stats band and dark footer">
+          </picture>
+      </figure>
+
+      <section class="case-section" id="next" aria-labelledby="case-next">
+        <div class="case-section__head">
+          <p class="case-section__num">05</p>
+          <h2 class="case-section__title" id="case-next">What I’d test next</h2>
+        </div>
+        <div class="case-section__body">
+          <ul class="case-next">
+            <li>Time how quickly first-time visitors find tracking, compared with the original page.</li>
+            <li>Check whether private senders and businesses each pick the right path without help.</li>
+            <li>Test whether the outcome-led card labels lead to more clicks than the original wording.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="case-end" aria-label="Case study">
+        <a class="button" href="./#work"><svg class="button__dot button__dot--star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg><span class="button__label">Back to all work</span><svg class="button__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer sayhi" id="contact">
+    <div class="sayhi__row">
+      <div class="sayhi__left">
+        <p class="sayhi__label">Say hi</p>
+        <a class="sayhi__mail" href="mailto:fatima.lari07@gmail.com" data-email="fatima.lari07@gmail.com">fatima.lari07@gmail.com</a>
+      </div>
+      <ul class="sayhi__icons">
+        <li><a href="https://www.linkedin.com/in/fatimalari" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5v6"/><circle cx="8" cy="7.6" r="1" fill="currentColor" stroke="none"/><path d="M12 16.5v-6M12 13.5c0-1.7 1.1-3 2.5-3s2.5 1 2.5 2.75v3.25"/></svg></a></li>
+        <li><a href="https://www.instagram.com/uxui.fatima" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.25" cy="6.75" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+        <li><a href="resume.html" aria-label="Resume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
