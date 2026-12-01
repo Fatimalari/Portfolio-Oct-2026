@@ -1572,3 +1572,261 @@ main > .resume-section:last-child { padding-bottom: 120px; }
   .sayhi__left { flex-direction: column; gap: 8px; }
   .sayhi__label, .sayhi__mail { font-size: 22px; }
 }
+
+/* Case study pages (lumina-dental.html): display title and facts, a
+   full-width cover, a three-part summary, then numbered sections with
+   the heading on the left and the text on the right (like the resume) */
+.case { padding: 200px var(--gutter) 0; }
+
+.case-hero__eyebrow {
+  margin: 0 0 12px;
+  font-size: 20px;
+  color: var(--color-text-muted);
+  font-weight: var(--weight-medium);
+}
+
+.case-hero__title {
+  margin: 0 0 24px;
+  font-size: var(--h2-size); /* same as the other pages' opening lines */
+  font-weight: var(--weight-medium);
+  line-height: 1.15;
+  color: var(--color-accent-strong);
+}
+
+.case-hero__intro {
+  max-width: 36em;
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+.case-facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin: 56px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-border);
+}
+
+.case-facts dt {
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.case-facts dd {
+  margin: 6px 0 0;
+  font-weight: var(--weight-medium);
+}
+
+.case-media { margin: 64px 0 0; }
+
+.case-media picture {
+  display: block;
+  background: var(--color-secondary); /* shows while the image loads */
+}
+
+.case-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.case-design .case-media { margin-top: 32px; }
+
+.case-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin: 80px 0 0;
+  padding: 40px;
+  background: var(--color-secondary);
+}
+
+.case-summary p { margin: 0; line-height: 1.6; }
+
+.case-summary .case-summary__label,
+.case-lens .case-lens__label {
+  margin-bottom: 8px;
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.case-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 64px;
+  margin-top: 120px;
+  padding-top: 40px;
+  border-top: 1px solid var(--color-text);
+}
+
+.case-section--designs { display: block; }
+.case-section--designs .case-section__head { margin-bottom: 16px; }
+
+.case-section__num {
+  margin: 0;
+  font-weight: var(--weight-semibold);
+  color: var(--color-accent);
+}
+
+.case-section__title {
+  margin: 8px 0 0;
+  color: var(--color-accent-strong);
+  font-size: var(--h2-size);
+  font-weight: var(--weight-medium);
+  line-height: 1.15;
+}
+
+.case-section__body p { margin: 0 0 20px; line-height: 1.6; }
+
+.case-section__body .case-lead,
+.case-lead {
+  margin: 0 0 32px;
+  font-size: 22px;
+  font-weight: var(--weight-medium);
+  line-height: 1.5;
+}
+
+.case-points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-points li + li {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--color-border);
+}
+
+.case-points h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: var(--weight-medium);
+}
+
+.case-points p { margin: 0; color: var(--color-text-muted); }
+
+.case-goals,
+.case-next {
+  margin: 0;
+  padding-left: 1.4em;
+  line-height: 1.6;
+}
+
+.case-goals li + li,
+.case-next li + li { margin-top: 12px; }
+.case-goals li::marker { color: var(--color-accent); font-weight: var(--weight-semibold); }
+.case-next li::marker { color: var(--color-accent); }
+
+.case-design { margin-top: 72px; }
+
+.case-design__text { max-width: 50%; }
+
+.case-design__text h3 {
+  margin: 0 0 12px;
+  font-size: 26px;
+  font-weight: var(--weight-medium);
+  line-height: 1.3;
+}
+
+.case-design__text > p { margin: 0; line-height: 1.6; }
+
+.case-lens {
+  margin: 24px 0 0;
+  padding: 20px 24px;
+  background: var(--color-secondary);
+  border-left: 3px solid var(--color-accent);
+}
+
+.case-lens p { margin: 0; line-height: 1.6; }
+
+.case-end {
+  margin-top: 96px;
+  padding-top: 40px;
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 767px) {
+  .case { padding-top: 120px; }
+  .case-hero__title { margin-bottom: 24px; }
+  .case-hero__intro { font-size: 19px; }
+  .case-facts { grid-template-columns: 1fr 1fr; margin-top: 40px; }
+  .case-media { margin-top: 40px; }
+  .case-summary { grid-template-columns: 1fr; gap: 24px; margin-top: 48px; padding: 24px 20px; }
+  .case-section { grid-template-columns: 1fr; margin-top: 72px; padding-top: 28px; }
+  .case-section__head { margin-bottom: 24px; }
+  .case-section__body .case-lead,
+  .case-lead { font-size: 19px; }
+  .case-design { margin-top: 48px; }
+  .case-design__text { max-width: none; }
+  .case-design .case-media { margin-top: 24px; }
+  .case-end { margin-top: 64px; }
+}
+
+/* Case study layout A: a contents list on the left that stays in view,
+   the case study on the right. Phones: the list is hidden. */
+.case { display: grid; grid-template-columns: 200px minmax(0, 1fr); column-gap: 80px; }
+.case > * { grid-column: 2; }
+.case [id] { scroll-margin-top: 120px; }
+
+.case-nav {
+  grid-column: 1;
+  grid-row: 1 / span 20;
+  align-self: start;
+  position: sticky;
+  top: 120px;
+  margin-top: 6px;
+}
+
+.case-nav__label {
+  margin: 0 0 16px;
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.case-nav__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-left: 1px solid var(--color-border);
+}
+
+.case-nav__list a {
+  display: block;
+  margin-left: -1px;
+  padding: 8px 0 8px 16px;
+  border-left: 2px solid transparent;
+  font-size: 15px;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.case-nav__list a:hover { color: var(--color-text); }
+
+.case-nav__list a[aria-current="true"] {
+  border-color: var(--color-accent-strong);
+  color: var(--color-accent-strong);
+  font-weight: var(--weight-semibold);
+}
+
+/* one column inside: heading above its text */
+.case-section { grid-template-columns: minmax(0, 1fr); }
+.case-section__head { margin-bottom: 24px; }
+.case-design__text { max-width: 40em; }
+
+@media (max-width: 1023px) {
+  .case { display: block; }
+  .case-nav { display: none; }
+}

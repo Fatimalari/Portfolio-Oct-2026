@@ -21,6 +21,9 @@
     ".site-footer__bar", ".sayhi__row",
     ".about-page__title", ".about-page__text", ".about-page__media",
     ".approach__item", ".insights__intro",
+    ".case-hero__eyebrow", ".case-hero__title", ".case-hero__intro", ".case-facts",
+    ".case-media", ".case-summary", ".case-section__head", ".case-section__body",
+    ".case-design__text", ".case-end",
     ".beyond__text", ".beyond__photo",
     ".resume-page__title", ".resume-head", ".resume-summary",
     ".resume-row", ".resume-skills__label", ".resume-tags"
