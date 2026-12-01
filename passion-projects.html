@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passion projects — Fatima Lari, UX/UI Designer</title>
+  <meta name="description" content="Passion projects by Fatima Lari: self-initiated website concepts for real estate, travel and solar energy.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Passion projects — Fatima Lari, UX/UI Designer">
+  <meta property="og:description" content="Passion projects by Fatima Lari: self-initiated website concepts for real estate, travel and solar energy.">
+  <meta property="og:url" content="https://fatimalari.github.io/Portfolio-Oct-2026/passion-projects.html">
+  <meta property="og:image" content="https://fatimalari.github.io/Portfolio-Oct-2026/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/poppins-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css?v=123">
+  <link rel="stylesheet" href="css/main.css?v=123">
+  <script>
+    /* Lets iOS Safari show :active (tap) states */
+    document.addEventListener("touchstart", function () {}, { passive: true });
+  </script>
+  <script src="js/vendor/gsap.min.js?v=123" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js?v=123" defer></script>
+  <script src="js/motion.js?v=123" defer></script>
+  <script src="js/social.js?v=123" defer></script>
+  <script src="js/buttons.js?v=123" defer></script>
+  <script src="js/clock.js?v=123" defer></script>
+  <script src="js/menu.js?v=123" defer></script>
+  <script src="js/header.js?v=123" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-header__logo" href="./">Fatima Lari</a>
+    <p class="site-header__loc"><span>Debrecen, Hungary<span class="js-local-time"></span></span></p>
+    <nav class="site-header__nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-drawer" aria-label="Open menu">
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+    </button>
+  </header>
+
+  <!-- Phone menu: a drawer that slides in from the right (js/menu.js) -->
+  <div class="drawer" id="menu-drawer" hidden>
+    <div class="drawer__backdrop" data-close-menu></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <button class="drawer__close" type="button" aria-label="Close menu" data-close-menu>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav aria-label="Mobile">
+        <ul class="drawer__links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <article class="case case--showcase">
+      <header class="case-hero">
+        <p class="case-hero__eyebrow">Design showcase · Concept design</p>
+        <h1 class="case-hero__title">Passion projects</h1>
+        <p class="case-hero__intro">I design these for practice. I’ll come across something interesting, get a bit obsessed, and next thing I know I’m three screens deep. No client asked for any of this. I just really love making things.</p>
+      </header>
+
+      <section class="case-showcase" aria-labelledby="showcase-urbannest">
+        <p class="case-showcase__kind">Real estate website</p>
+        <h2 class="case-showcase__title" id="showcase-urbannest">UrbanNest</h2>
+        <p class="case-showcase__text">A real estate site for finding your next home, with a clear property search up front and calm, trustworthy inner pages for the team, FAQ and contact.</p>
+        <figure class="case-media">
+          <picture>
+            <source srcset="images/case/passion/urbannest.webp" type="image/webp">
+            <img src="images/case/passion/urbannest.jpg" width="1600" height="1111" decoding="async" alt="UrbanNest real estate website: homepage with property search, and inner pages with team, FAQ and footer">
+          </picture>
+        </figure>
+      </section>
+
+
+      <section class="case-showcase" aria-labelledby="showcase-jorneo">
+        <p class="case-showcase__kind">Travel landing page</p>
+        <h2 class="case-showcase__title" id="showcase-jorneo">Jorneo</h2>
+        <p class="case-showcase__text">Clean, modern and uncluttered, built on generous spacing, a clear hierarchy and imagery that lets the destination speak for itself.</p>
+        <figure class="case-media">
+          <picture>
+            <source srcset="images/case/passion/jorneo.webp" type="image/webp">
+            <img src="images/case/passion/jorneo.jpg" width="1600" height="2049" loading="lazy" decoding="async" alt="Jorneo travel landing page for Skardu: mountain hero, about section, destinations, packages, testimonials, FAQ and footer">
+          </picture>
+        </figure>
+      </section>
+
+
+      <section class="case-showcase" aria-labelledby="showcase-solera">
+        <p class="case-showcase__kind">Solar energy landing page</p>
+        <h2 class="case-showcase__title" id="showcase-solera">Solera</h2>
+        <p class="case-showcase__text">A solar site designed to build trust and guide homeowners towards a confident yes, with strong visuals, easy navigation and copy that tackles the doubts homeowners actually have. Every section points to a clear action.</p>
+        <figure class="case-media">
+          <picture>
+            <source srcset="images/case/passion/solera.webp" type="image/webp">
+            <img src="images/case/passion/solera.jpg" width="1600" height="2012" loading="lazy" decoding="async" alt="Solera solar energy landing page: hero, trust numbers, why solar, savings, testimonials and newsletter footer">
+          </picture>
+        </figure>
+      </section>
+
+      <nav class="case-end" aria-label="Case study">
+        <a class="button" href="./#work"><svg class="button__dot button__dot--star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg><span class="button__label">Back to all work</span><svg class="button__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer sayhi" id="contact">
+    <div class="sayhi__row">
+      <div class="sayhi__left">
+        <p class="sayhi__label">Say hi</p>
+        <a class="sayhi__mail" href="mailto:fatima.lari07@gmail.com" data-email="fatima.lari07@gmail.com">fatima.lari07@gmail.com</a>
+      </div>
+      <ul class="sayhi__icons">
+        <li><a href="https://www.linkedin.com/in/fatimalari" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5v6"/><circle cx="8" cy="7.6" r="1" fill="currentColor" stroke="none"/><path d="M12 16.5v-6M12 13.5c0-1.7 1.1-3 2.5-3s2.5 1 2.5 2.75v3.25"/></svg></a></li>
+        <li><a href="https://www.instagram.com/uxui.fatima" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.25" cy="6.75" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+        <li><a href="resume.html" aria-label="Resume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

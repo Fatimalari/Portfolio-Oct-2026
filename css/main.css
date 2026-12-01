@@ -1906,3 +1906,24 @@ main > .resume-section:last-child { padding-bottom: 120px; }
   overflow: hidden;
   box-shadow: 0 1px 2px rgba(20, 26, 46, 0.04), 0 12px 32px -8px rgba(20, 26, 46, 0.14);
 }
+
+/* Passion projects: a small label and a short line above each project */
+.case-showcase__kind {
+  margin: 0 0 8px;
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.case-showcase .case-showcase__kind + .case-showcase__title { margin-bottom: 16px; }
+
+.case-showcase__text {
+  max-width: 40em;
+  margin: 0 0 40px;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.case-showcase > .case-media { margin: 0; }
