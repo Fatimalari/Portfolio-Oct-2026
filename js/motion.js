@@ -23,7 +23,7 @@
     ".approach__item", ".insights__intro",
     ".case-hero__eyebrow", ".case-hero__title", ".case-hero__intro", ".case-facts",
     ".case-media", ".case-summary", ".case-section__head", ".case-section__body",
-    ".case-design__text", ".case-end",
+    ".case-design__text", ".case-end", ".case-showcase__title", ".case-showcase__pair .case-media",
     ".beyond__text", ".beyond__photo",
     ".resume-page__title", ".resume-head", ".resume-summary",
     ".resume-row", ".resume-skills__label", ".resume-tags"

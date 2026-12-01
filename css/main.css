@@ -1863,3 +1863,36 @@ main > .resume-section:last-child { padding-bottom: 120px; }
   font-size: var(--text-secondary-size);
   color: var(--color-text-muted);
 }
+
+/* Design showcase pages (skinstudio.html): no contents list, full width,
+   tall screens shown two side by side under a small heading */
+.case--showcase { display: block; }
+
+.case-showcase {
+  margin-top: 120px;
+  padding-top: 40px;
+  border-top: 1px solid var(--color-text);
+}
+
+.case-showcase__title {
+  margin: 0 0 40px;
+  font-size: var(--h2-size);
+  font-weight: var(--weight-medium);
+  line-height: 1.15;
+  color: var(--color-accent-strong);
+}
+
+.case-showcase__pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.case-showcase__pair .case-media { margin: 0; }
+
+@media (max-width: 767px) {
+  .case-showcase { margin-top: 72px; padding-top: 28px; }
+  .case-showcase__title { margin-bottom: 24px; }
+  .case-showcase__pair { grid-template-columns: 1fr; gap: 20px; }
+}
