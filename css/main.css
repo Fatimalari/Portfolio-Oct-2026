@@ -1929,3 +1929,31 @@ main > .resume-section:last-child { padding-bottom: 120px; }
 }
 
 .case-showcase > .case-media { margin: 0; }
+
+/* Hero photo: a black-and-white cutout rising out of a lavender arch */
+.hero__photo { aspect-ratio: 4 / 5; }
+
+.hero__arch {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 18%;
+  bottom: 0;
+  border-radius: 999px 999px 16px 16px;
+  background: var(--color-secondary);
+}
+
+.hero__cut {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: auto;
+  height: 100%;
+  transform: translateX(-50%);
+}
+
+.hero__photo .hero__badge { z-index: 2; right: -30px; bottom: 24px; }
+
+@media (max-width: 767px) {
+  .hero__photo .hero__badge { right: -36px; bottom: 16px; }
+}
