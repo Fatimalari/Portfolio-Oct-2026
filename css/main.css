@@ -982,14 +982,17 @@ main > .section:last-child { padding-bottom: 120px; }
   line-height: 1.6;
 }
 
-.resume-skills {
+/* One row per group (UX, UI, Tools, AI), split by light lines like
+   the experience rows */
+.resume-skills > div {
   display: grid;
   grid-template-columns: 50% 50%;
-  row-gap: 32px;
 }
 
-.resume-skills > div {
-  display: contents;
+.resume-skills > div + div {
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid var(--color-border);
 }
 
 .resume-skills__label {
@@ -1022,12 +1025,11 @@ main > .resume-section:last-child { padding-bottom: 120px; }
 
   .resume-head__eyebrow { font-size: 16px; }
   .resume-row,
-  .resume-skills { grid-template-columns: 1fr; gap: 8px; }
+  .resume-skills > div { grid-template-columns: 1fr; gap: 8px; }
+  .resume-skills > div + div { margin-top: 28px; padding-top: 28px; }
   .resume-row + .resume-row { margin-top: 32px; padding-top: 32px; }
   .resume-row__title { font-size: 22px; }
   .resume-summary { margin-top: 32px; }
-  .resume-skills { row-gap: 8px; }
-  .resume-tags { margin: 0 0 24px; }
   main > .resume-section:last-child { padding-bottom: 80px; }
 }
 
