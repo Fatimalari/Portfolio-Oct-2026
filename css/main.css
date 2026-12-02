@@ -1398,74 +1398,54 @@ main > .resume-section:last-child { padding-bottom: 120px; }
 .is-loading body { overflow: hidden; }
 .is-loaded body { overflow: auto; }
 
-/* Stairs exit: five navy columns lift away one after another, left to
-   right, after the name and counter fade out */
-.preloader__stairs {
+/* Navy cover: the flower turns in, the name slides in beside it, then
+   the whole panel slides up to reveal the page */
+.preloader__panel {
   position: absolute;
   inset: 0;
-  display: flex;
+  display: grid;
+  place-items: center;
+  background: var(--color-accent-strong);
+  transition: transform 0.9s cubic-bezier(0.76, 0, 0.24, 1);
 }
 
-.preloader__stairs span {
-  flex: 1;
-  margin-right: -1px; /* no hairline gaps between columns */
-  background: var(--color-accent);
-  transition: transform 0.8s cubic-bezier(0.76, 0, 0.24, 1);
-}
+.is-loaded .preloader__panel { transform: translateY(-100%); }
 
-.preloader__stairs span:nth-child(2) { transition-delay: 0.07s; }
-.preloader__stairs span:nth-child(3) { transition-delay: 0.14s; }
-.preloader__stairs span:nth-child(4) { transition-delay: 0.21s; }
-.preloader__stairs span:nth-child(5) { transition-delay: 0.28s; }
-
-.is-loaded .preloader__stairs span { transform: translateY(-100%); }
-
-.preloader__center,
-.preloader__bar { transition: opacity 0.3s ease; }
-
-.is-loaded .preloader__center,
-.is-loaded .preloader__bar { opacity: 0; }
-
-.preloader__center {
-  position: absolute;
-  inset: 0;
+.preloader__mark {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
   gap: 16px;
-  padding: 0 var(--gutter);
-  text-align: center;
 }
 
-.preloader__title {
-  font-size: var(--h2-size);
+.preloader__star {
+  width: 44px;
+  height: 44px;
+  opacity: 0;
+  transform: scale(0.4) rotate(-90deg);
+  animation: preloader-star 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.preloader__name {
+  overflow: hidden;
+  font-size: 30px;
   font-weight: var(--weight-medium);
-  line-height: 1.25;
+  line-height: 1.2;
 }
 
-.preloader__count {
-  font-size: var(--h3-size);
-  font-weight: var(--weight-medium);
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
+.preloader__name span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateX(-12px);
+  animation: preloader-name 0.6s 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-.preloader__bar {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 4px;
-  background: rgba(255, 255, 255, 0.25);
-}
+@keyframes preloader-star { to { opacity: 1; transform: none; } }
+@keyframes preloader-name { to { opacity: 1; transform: none; } }
 
-.preloader__bar-fill {
-  display: block;
-  height: 100%;
-  background: #fff;
-  transform: scaleX(0);
-  transform-origin: left;
+@media (max-width: 767px) {
+  .preloader__star { width: 34px; height: 34px; }
+  .preloader__name { font-size: 24px; }
+  .preloader__mark { gap: 12px; }
 }
 
 /* Hero entrance after the preloader lifts. The headline uses the block
