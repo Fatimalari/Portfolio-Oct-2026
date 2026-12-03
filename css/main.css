@@ -1541,11 +1541,23 @@ main > .resume-section:last-child { padding-bottom: 120px; }
   border-radius: 50%;
   background: var(--color-secondary);
   color: var(--color-text);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
+/* Hover: the circle turns white and lifts with a soft shadow, like the
+   "Click to copy" pill */
 .sayhi__icons a:hover,
-.sayhi__icons a:focus-visible { background: var(--color-accent-strong); color: #fff; }
+.sayhi__icons a:focus-visible {
+  background: #fff;
+  color: var(--color-accent-strong);
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 1px var(--color-border), 0 8px 20px -8px rgba(20, 26, 46, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sayhi__icons a:hover,
+  .sayhi__icons a:focus-visible { transform: none; }
+}
 
 .sayhi__icons svg { width: 22px; height: 22px; }
 
