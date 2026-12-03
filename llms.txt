@@ -1,0 +1,26 @@
+# Fatima Lari — UX/UI Designer
+
+> Fatima Lari is a UX/UI and product designer based in Debrecen, Hungary. She designs human-centred websites and digital products end to end, from research and user flows to interface design, design systems and developer-ready handoff. She is open to remote and EU-based roles.
+
+## About
+- Current role: Product & Brand Designer at HNZ TEK (remote, 2026 – present)
+- Previous role: UX/UI Designer at Araft (remote, 2025 – 2026)
+- Background: Bachelor of Dental Surgery (BDS), Dow University of Health Sciences; moved into design after dentistry
+- Certification: Google UX Design Professional Certificate
+- Skills: user research, journey mapping, information architecture, wireframing, prototyping, usability testing, interaction design, accessibility, visual design, design systems, responsive web design
+- Tools: Figma, Framer, WordPress, Stitch, ClickUp, Slack; AI-assisted workflow with Figma AI, Figma Make, ChatGPT, Claude and Gemini
+
+## Work
+- [Lumina Dental](https://fatimalari.github.io/Portfolio-Oct-2026/lumina-dental.html): case study of a concept dental clinic website where patients see prices upfront and book online in four steps, without calling.
+- [DHL Hungary](https://fatimalari.github.io/Portfolio-Oct-2026/dhl-hungary.html): case study of a concept homepage redesign built around parcel tracking, separate paths for private and business senders, and a trust layer.
+- [Skinstudio](https://fatimalari.github.io/Portfolio-Oct-2026/skinstudio.html): design showcase of an online skincare store built around honest pricing and easy product discovery.
+- [Passion projects](https://fatimalari.github.io/Portfolio-Oct-2026/passion-projects.html): self-initiated website concepts for real estate (UrbanNest), travel (Jorneo) and solar energy (Solera).
+
+## Pages
+- [Home](https://fatimalari.github.io/Portfolio-Oct-2026/)
+- [About](https://fatimalari.github.io/Portfolio-Oct-2026/about.html)
+- [Resume](https://fatimalari.github.io/Portfolio-Oct-2026/resume.html) · [Resume PDF](https://fatimalari.github.io/Portfolio-Oct-2026/resume.pdf)
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/fatimalari
+- Email: see the "Say hi" section at the bottom of any page on https://fatimalari.github.io/Portfolio-Oct-2026/
