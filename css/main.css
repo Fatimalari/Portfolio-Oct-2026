@@ -34,7 +34,7 @@
   font-size: 25px;
   font-weight: var(--weight-bold);
   line-height: 1;
-  color: var(--color-text);
+  color: var(--color-accent-strong); /* navy, like the headings */
   text-decoration: none;
 }
 
