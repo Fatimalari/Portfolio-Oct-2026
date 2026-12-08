@@ -11,16 +11,16 @@
 - Tools: Figma, Framer, WordPress, Stitch, ClickUp, Slack; AI-assisted workflow with Figma AI, Figma Make, ChatGPT, Claude and Gemini
 
 ## Work
-- [Lumina Dental](https://fatimalari.github.io/Portfolio-Oct-2026/lumina-dental.html): case study of a concept dental clinic website where patients see prices upfront and book online in four steps, without calling.
-- [DHL Hungary](https://fatimalari.github.io/Portfolio-Oct-2026/dhl-hungary.html): case study of a concept homepage redesign built around parcel tracking, separate paths for private and business senders, and a trust layer.
-- [Skinstudio](https://fatimalari.github.io/Portfolio-Oct-2026/skinstudio.html): design showcase of an online skincare store built around honest pricing and easy product discovery.
-- [Passion projects](https://fatimalari.github.io/Portfolio-Oct-2026/passion-projects.html): self-initiated website concepts for real estate (UrbanNest), travel (Jorneo) and solar energy (Solera).
+- [Lumina Dental](https://fatimalari.com/lumina-dental.html): case study of a concept dental clinic website where patients see prices upfront and book online in four steps, without calling.
+- [DHL Hungary](https://fatimalari.com/dhl-hungary.html): case study of a concept homepage redesign built around parcel tracking, separate paths for private and business senders, and a trust layer.
+- [Skinstudio](https://fatimalari.com/skinstudio.html): design showcase of an online skincare store built around honest pricing and easy product discovery.
+- [Passion projects](https://fatimalari.com/passion-projects.html): self-initiated website concepts for real estate (UrbanNest), travel (Jorneo) and solar energy (Solera).
 
 ## Pages
-- [Home](https://fatimalari.github.io/Portfolio-Oct-2026/)
-- [About](https://fatimalari.github.io/Portfolio-Oct-2026/about.html)
-- [Resume](https://fatimalari.github.io/Portfolio-Oct-2026/resume.html) · [Resume PDF](https://fatimalari.github.io/Portfolio-Oct-2026/resume.pdf)
+- [Home](https://fatimalari.com/)
+- [About](https://fatimalari.com/about.html)
+- [Resume](https://fatimalari.com/resume.html) · [Resume PDF](https://fatimalari.com/resume.pdf)
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/fatimalari
-- Email: see the "Say hi" section at the bottom of any page on https://fatimalari.github.io/Portfolio-Oct-2026/
+- Email: see the "Say hi" section at the bottom of any page on https://fatimalari.com/
