@@ -5,18 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lumina Dental case study — Fatima Lari, UX/UI Designer</title>
   <link rel="canonical" href="https://fatimalari.com/lumina-dental.html">
-  <meta name="description" content="How Fatima Lari designed a dental clinic website where patients can see prices and book online without calling.">
+  <meta name="description" content="How Fatima Lari designed a responsive dental clinic website where patients can see prices and book online without calling.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Lumina Dental case study — Fatima Lari, UX/UI Designer">
-  <meta property="og:description" content="How Fatima Lari designed a dental clinic website where patients can see prices and book online without calling.">
+  <meta property="og:description" content="How Fatima Lari designed a responsive dental clinic website where patients can see prices and book online without calling.">
   <meta property="og:url" content="https://fatimalari.com/lumina-dental.html">
   <meta property="og:image" content="https://fatimalari.com/images/og-image.png?v=3">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="fonts/poppins-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/tokens.css?v=131">
   <link rel="stylesheet" href="css/main.css?v=131">
+  <style>
+    .case-media img { border: 1px solid var(--color-border); border-radius: 12px; box-shadow: 0 1px 2px rgba(20, 26, 46, 0.04), 0 12px 32px -8px rgba(20, 26, 46, 0.14); }
+    .case-facts a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+    .case-pair { display: grid; gap: 24px; margin-top: 32px; }
+    .case-media--wide + .case-section__body { margin-top: 56px; }
+    @media (max-width: 767px) { .case-media--wide + .case-section__body { margin-top: 40px; } }
+    .case-pair .case-media { margin: 0; }
+  </style>
   <script>
     /* Lets iOS Safari show :active (tap) states */
     document.addEventListener("touchstart", function () {}, { passive: true });
@@ -38,8 +46,8 @@
       "@type": "CreativeWork",
       "name": "Lumina Dental",
       "url": "https://fatimalari.com/lumina-dental.html",
-      "description": "How Fatima Lari designed a dental clinic website where patients can see prices and book online without calling.",
-      "image": "https://fatimalari.com/images/case/lumina/cover.jpg",
+      "description": "How Fatima Lari designed a responsive dental clinic website where patients can see prices and book online without calling.",
+      "image": "https://fatimalari.com/images/case/lumina-v2/cover-devices.jpg",
       "genre": "Website design",
       "author": {
         "@id": "https://fatimalari.com/#person"
@@ -132,7 +140,6 @@
 
   <main>
     <article class="case">
-      <!-- Contents: stays in view on desktop and marks the section being read (js/case-nav.js) -->
       <nav class="case-nav" aria-label="On this page">
         <p class="case-nav__label">On this page</p>
         <ol class="case-nav__list">
@@ -140,29 +147,29 @@
           <li><a href="#problem">The problem</a></li>
           <li><a href="#goals">Design goals</a></li>
           <li><a href="#designs">Key designs</a></li>
+          <li><a href="#mobile">Designing for phones</a></li>
+          <li><a href="#visual">One visual language</a></li>
           <li><a href="#testing">User testing</a></li>
           <li><a href="#outcome">Outcome</a></li>
           <li><a href="#next">What I’d improve next</a></li>
         </ol>
       </nav>
+
       <header class="case-hero" id="overview">
         <p class="case-hero__eyebrow">Case study · Website design</p>
         <h1 class="case-hero__title">Lumina Dental</h1>
-        <p class="case-hero__intro">A concept dental clinic website, designed from scratch. Patients can check real availability and book an appointment online, without the phone call most clinic sites still require.</p>
+        <p class="case-hero__intro">A concept dental clinic website, designed from scratch and now live on desktop and mobile. Patients can view transparent pricing, check availability, and book appointments online, without needing to make a phone call like most clinic websites still require.</p>
 
         <dl class="case-facts">
-          <div><dt>Timeline</dt><dd>2 weeks</dd></div>
-          <div><dt>Platform</dt><dd>Website · desktop (mobile in progress)</dd></div>
+          <div><dt>Platform</dt><dd>Responsive website</dd></div>
           <div><dt>Role</dt><dd>UX/UI Designer</dd></div>
           <div><dt>Work type</dt><dd>Concept</dd></div>
+          <div><dt>Live site</dt><dd><a href="https://fatimalari.github.io/lumina-dental/">View the website</a></dd></div>
         </dl>
       </header>
 
       <figure class="case-media case-media--cover">
-        <picture>
-          <source srcset="images/case/lumina/cover.webp" type="image/webp">
-          <img src="images/case/lumina/cover.jpg" width="1600" height="1083" decoding="async" alt="Lumina Dental homepage on a laptop: “Redefining the dental care experience” hero with a Book an Appointment button">
-        </picture>
+        <img src="images/case/lumina-v2/cover-devices.jpg" width="1600" height="1083" decoding="async" alt="Lumina Dental homepage hero on a laptop and a phone: a dentist showing a tooth model, with the headline “Redefining The Dental Care Experience” and a Book an Appointment button">
       </figure>
 
       <section class="case-summary" aria-label="Summary">
@@ -172,7 +179,7 @@
         </div>
         <div class="case-summary__item">
           <p class="case-summary__label">What I did</p>
-          <p>Designed the full site, with a 4-step online booking flow, upfront prices and a separate path for treatments that need a dentist first.</p>
+          <p>Designed the full site, with a 4-step online booking flow, upfront prices, and a separate path for treatments that need a dentist’s assessment first.</p>
         </div>
         <div class="case-summary__item">
           <p class="case-summary__label">Outcome</p>
@@ -189,7 +196,7 @@
           <p class="case-lead">Most dental clinic websites still treat the phone as the only way to book an appointment. That creates four problems at once.</p>
           <ul class="case-points">
             <li><h3>Booking friction</h3><p>Patients have to call during business hours, wait on hold and go back and forth on times. A two-minute task turns into a phone call.</p></li>
-            <li><h3>No safe way to self-serve</h3><p>Some treatments, like a root canal or bone grafting, need a dentist’s judgment first. Most sites don’t separate “safe to book yourself” from “needs a dentist to decide”, so patients either can’t book at all or book the wrong thing.</p></li>
+            <li><h3>No safe way to self-serve</h3><p>Some treatments, like a root canal, need a dentist’s judgment first. Most sites don’t separate “safe to book yourself” from “needs a dentist to decide”, so patients either can’t book at all or book the wrong thing.</p></li>
             <li><h3>Emergencies get buried</h3><p>A patient in real pain doesn’t want to fill out a form. They want to know, right away, whether to call or just walk in.</p></li>
             <li><h3>Prices are hidden</h3><p>Patients walk in not knowing whether a filling costs 3.000 Ft or 30.000 Ft, and find out mid-conversation with the receptionist. That’s a bad moment to learn the budget doesn’t match.</p></li>
           </ul>
@@ -209,6 +216,7 @@
             <li>Give emergencies their own fast path, separate from routine booking.</li>
             <li>Show real prices upfront, so no one walks in unsure about cost.</li>
             <li>Build trust early, with named dentists and their specialties, not a generic “our team”.</li>
+            <li>Make every page work just as well on a phone as on a computer.</li>
           </ol>
         </div>
       </section>
@@ -221,56 +229,75 @@
 
         <div class="case-design">
           <div class="case-design__text">
-            <h3>Book without calling</h3>
-            <p>The hero leads straight to “Book an Appointment”. Every section below it (services, specialists, testimonials) builds the case for trusting this clinic before anyone picks up the phone.</p>
-          </div>
-          <figure class="case-media">
-            <video src="images/case/lumina/hero.mp4" poster="images/case/lumina/hero-poster.jpg" width="1060" height="572" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: the Lumina Dental homepage hero with Book an Appointment"></video>
-          </figure>
-        </div>
-
-        <div class="case-design">
-          <div class="case-design__text">
-            <h3>Book it yourself, or let the dentist decide</h3>
-            <p>Services are split into two groups. Common treatments, like checkups and cleaning, can be booked directly. Treatments like root canals are marked “Recommended after exam”, so patients aren’t guessing at their own diagnosis.</p>
+            <h3>Book Your Appointment with Confidence</h3>
+            <p>Every service card shows its price and length, with a “Book Service” link that opens booking with that treatment already chosen. Filters let patients narrow the list by type of care. Below, one price table splits treatments patients can book directly from those that start at a base price and are confirmed after an exam.</p>
             <aside class="case-lens">
               <p class="case-lens__label">Clinical lens</p>
-              <p>Knowing which treatments patients can safely book, and which need a dentist’s examination first, takes clinical judgment. That’s what makes this split trustworthy, not a random choice.</p>
+              <p>Knowing which treatments patients can safely book, and which need a dentist’s examination first, takes clinical judgment. That’s what makes the “Recommended after exam” split trustworthy, not a random choice.</p>
             </aside>
           </div>
-          <figure class="case-media">
-            <video src="images/case/lumina/services.mp4" poster="images/case/lumina/services-poster.jpg" width="1060" height="572" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: filtering the services grid and booking a service"></video>
-          </figure>
-        </div>
-
-        <div class="case-design">
-          <div class="case-design__text">
-            <h3>See the price before you book</h3>
-            <p>Every common treatment has a listed price, and every dentist-recommended treatment has a starting price. Patients can check the cost before they book, not once they’re already in the chair.</p>
+          <div class="case-pair">
+            <figure class="case-media"><img src="images/case/lumina-v2/services.jpg" width="1600" height="1361" loading="lazy" decoding="async" alt="Services page: filter pills above a grid of nine service cards, each with an icon, short description, price, length and Book Service link"></figure>
+            <figure class="case-media"><img src="images/case/lumina-v2/prices.jpg" width="1600" height="1311" loading="lazy" decoding="async" alt="Transparent Pricing table: common treatments with fixed prices, then treatments recommended after an exam with starting prices"></figure>
           </div>
-          <figure class="case-media">
-            <video src="images/case/lumina/prices.mp4" poster="images/case/lumina/prices-poster.jpg" width="1060" height="572" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: scrolling the treatment price table"></video>
-          </figure>
         </div>
 
         <div class="case-design">
           <div class="case-design__text">
             <h3>Book online in four steps</h3>
-            <p>Pick a treatment, pick a date and time, add contact details, then get a confirmation with a reference number and an “Add to calendar” button. No call at any point, and nothing left for the patient to chase afterwards.</p>
+            <p>Pick a treatment, pick a date and time, add contact details, then get a confirmation. The date step leads with the soonest free slot, so most people can book in one tap. Full days stay visible but are clearly marked, so patients see availability at a glance. Coming from a service card skips the first step, and a summary of the booking and its price stays in view the whole time.</p>
           </div>
-          <figure class="case-media">
-            <video src="images/case/lumina/booking.mp4" poster="images/case/lumina/booking-poster.jpg" width="1060" height="572" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: the four-step online booking flow ending in a confirmation"></video>
-          </figure>
+          <figure class="case-media"><img src="images/case/lumina-v2/booking.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Booking step 2, Choose a date and time: a progress bar, a soonest-available slot card with Take this time, dentist choices, a row of days with full days marked, and a booking summary on the right"></figure>
         </div>
+
+        <div class="case-design">
+          <div class="case-design__text">
+            <h3>Specialists you can put a face to</h3>
+            <p>Each dentist gets a photo card with their name, specialty and years of experience. Hovering, or tapping on a phone, reveals their qualifications and links to LinkedIn and email, so patients can choose who treats them before they book.</p>
+          </div>
+          <figure class="case-media"><img src="images/case/lumina-v2/team.jpg" width="1600" height="1468" loading="lazy" decoding="async" alt="Experienced Specialists You Can Trust: six dentist photo cards with names, specialties and years of experience, one card open to show qualifications and contact links"></figure>
+        </div>
+      </section>
+
+      <section class="case-section case-section--designs" id="mobile" aria-labelledby="case-mobile">
+        <div class="case-section__head">
+          <p class="case-section__num">04</p>
+          <h2 class="case-section__title" id="case-mobile">Designing for phones</h2>
+        </div>
+        <div class="case-section__body">
+          <p class="case-lead">Many patients look for a dentist on their phone, often when something already hurts. The mobile version had to be just as quick as the desktop one, not a squeezed copy of it.</p>
+        </div>
+        <figure class="case-media case-media--wide"><img src="images/case/lumina-v2/phones.jpg" width="1600" height="809" loading="lazy" decoding="async" alt="Four phone screens: the full-screen homepage hero, service cards with prices, the price table as two-line rows, and booking step 2 with the soonest slot, dentist choices in two columns and a sticky booking bar"></figure>
+        <div class="case-section__body">
+          <ul class="case-points">
+            <li><h3>A hero that fills the screen</h3><p>The photo fills the whole phone screen, with the heading and buttons at the bottom left, within easy reach of a thumb.</p></li>
+            <li><h3>A price list made for small screens</h3><p>On a phone, each treatment is a clear two-line row: its name and what it includes on the left, the price on the right. The whole list reads top to bottom and is easy to scan with one thumb.</p></li>
+            <li><h3>Easy-to-tap dentist choices</h3><p>On a phone, “Any dentist” sits in one full-width box on top, and the six dentists fill three rows of two equal boxes, so every option is large and easy to tap.</p></li>
+            <li><h3>Booking with a sticky bar</h3><p>The chosen treatment, its price and the Back and Continue buttons stay pinned to the bottom of the screen through every step.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="case-section case-section--designs" id="visual" aria-labelledby="case-visual">
+        <div class="case-section__head">
+          <p class="case-section__num">05</p>
+          <h2 class="case-section__title" id="case-visual">One visual language</h2>
+        </div>
+        <div class="case-section__body">
+          <p class="case-lead">Real clinic photography and one hero pattern, repeated on every main page, make the site feel like a single, calm place.</p>
+          <p>Every hero uses a full-width photo with a soft navy shade on the left, so white text always reads clearly while the people in the photo stay in view. I tried several directions first, but came back to the full-bleed layout because it showed the clinic best.</p>
+        </div>
+        <figure class="case-media case-media--wide"><img src="images/case/lumina-v2/heroes.jpg" width="1624" height="928" loading="lazy" decoding="async" alt="The heroes of the Home, About Us, Services and Career pages side by side, each with a full-width clinic photo, a navy shade on the left and white text"></figure>
+        <figure class="case-media case-media--wide"><img src="images/case/lumina-v2/phone-heroes.jpg" width="1600" height="853" loading="lazy" decoding="async" alt="The Home, About Us and Career heroes on phones, each filling the screen with the text at the bottom left"></figure>
       </section>
 
       <section class="case-section" id="testing" aria-labelledby="case-testing">
         <div class="case-section__head">
-          <p class="case-section__num">04</p>
+          <p class="case-section__num">06</p>
           <h2 class="case-section__title" id="case-testing">User testing</h2>
         </div>
         <div class="case-section__body">
-          <p class="case-lead">I asked five people to try the site and book an appointment on their own, then talked through how it felt.</p>
+          <p class="case-lead">I asked five people to try the desktop site and book an appointment on their own, then talked through how it felt.</p>
           <ul class="case-points">
             <li><h3>Booking took just a few minutes</h3><p>Most of them completed a booking in a few minutes, and they found it easier than calling a clinic. The four-step flow did its job.</p></li>
             <li><h3>Upfront prices saved an awkward moment</h3><p>People said seeing the price before booking spared them the embarrassment of finding out at the reception desk that a treatment was more than they expected.</p></li>
@@ -281,32 +308,24 @@
 
       <section class="case-section" id="outcome" aria-labelledby="case-outcome">
         <div class="case-section__head">
-          <p class="case-section__num">05</p>
+          <p class="case-section__num">07</p>
           <h2 class="case-section__title" id="case-outcome">Outcome</h2>
         </div>
         <div class="case-section__body">
-          <p class="case-lead">I designed and mapped the full site, from the homepage to the blog to a working 4-step booking flow, and kept one calm, consistent visual system across every page. Testing confirmed the core ideas: booking online was quicker and easier than calling, and patients felt informed at every step.</p>
+          <p class="case-lead">Lumina Dental is a complete, live website on desktop and mobile, with a homepage and pages for About Us, services and prices, careers, the blog and contact, and a working 4-step booking flow, all brought together in one consistent visual system.</p>
           <p>Every treatment-related call (what’s bookable, and what needs an exam first) is based on real clinical judgment. That’s the part of this project I can’t fake, because I trained as a dentist before I trained as a designer.</p>
         </div>
       </section>
 
-      <figure class="case-media case-media--wide">
-        <picture>
-          <source srcset="images/case/lumina/overview.webp" type="image/webp">
-          <img src="images/case/lumina/overview.jpg" width="1600" height="1083" loading="lazy" decoding="async" alt="Overview of the Lumina Dental pages: homepage, services, treatment prices and booking flow">
-        </picture>
-      </figure>
-
       <section class="case-section" id="next" aria-labelledby="case-next">
         <div class="case-section__head">
-          <p class="case-section__num">06</p>
+          <p class="case-section__num">08</p>
           <h2 class="case-section__title" id="case-next">What I’d improve next</h2>
         </div>
         <div class="case-section__body">
           <ul class="case-next">
-            <li>I’m now designing the mobile version, adapting the four-step booking and price table for smaller screens so patients can book just as easily on their phones.</li>
-            <li>Look at where the slower testers got stuck, and smooth out those steps.</li>
-            <li>Test with a larger and more varied group, including older patients and people booking on their phones.</li>
+            <li>Test the mobile booking flow with people booking on their own phones.</li>
+            <li>Test with a larger and more varied group, including older patients.</li>
             <li>Test the emergency path, to check that someone in pain finds the call option straight away.</li>
             <li>Time bookings against a real phone call, to turn “a few minutes” into a measured comparison.</li>
           </ul>
